@@ -85,6 +85,67 @@ export async function fetchKrxActiveEtfAssetStatus(source, options = {}) {
   };
 }
 
+export async function fetchKrxEtfPdfHoldings(source, date, options = {}) {
+  const trdDd = normalizeDate(date);
+  const fullCode = options.fullCode || source.full_code || source.fullCode || (await findKrxFullCode(source.code));
+  if (!fullCode) throw new Error(`KRX full code not found for ${source.code}`);
+
+  const json = await fetchKrxMdcJson("dbms/MDC/STAT/standard/MDCSTAT05001", {
+    locale: "ko_KR",
+    tboxisuCd_finder_secuprodisu1: `${source.code}/${source.name}`,
+    isuCd: fullCode,
+    isuCd2: fullCode,
+    codeNmisuCd_finder_secuprodisu1: source.name,
+    param1isuCd_finder_secuprodisu1: "",
+    trdDd,
+    share: "1",
+    money: "1"
+  }, options);
+
+  const output = Array.isArray(json.output) ? json.output : [];
+  if (!output.length) {
+    throw new Error(`No KRX PDF holdings for ${source.code} ${date}`);
+  }
+
+  return output.map((row) => {
+    const stockCode = normalizeComponentCode(row.COMPST_ISU_CD, row.COMPST_ISU_NM);
+    return {
+      date: formatDate(trdDd),
+      etf_code: source.code,
+      stock_code: stockCode,
+      stock_name: stockCode === "CASH" ? "현금" : cleanText(row.COMPST_ISU_NM),
+      market: inferComponentMarket(stockCode),
+      sector: "",
+      quantity: toNumber(row.COMPST_ISU_CU1_SHRS),
+      weight: toNumber(row.COMPST_RTO),
+      value_krw: toNumber(row.VALU_AMT || row.COMPST_AMT),
+      source_url: `${KRX_MDC_BASE_URL}/contents/MDC/STAT/standard/MDCSTAT050.jsp`,
+      collected_at: new Date().toISOString()
+    };
+  });
+}
+
+export async function findKrxFullCode(shortCode, options = {}) {
+  const query = encodeURIComponent(shortCode);
+  const url = `${KRX_MDC_BASE_URL}/comm/finder/autocomplete.jspx?contextName=finder_secuprodisu_etf&value=${query}&viewCount=20&bldPath=%2Fdbms%2Fcomm%2Ffinder%2Ffinder_secuprodisu_etf_autocomplete`;
+  const response = await fetch(url, {
+    headers: {
+      referer: `${KRX_MDC_BASE_URL}/contents/MDC/STAT/standard/MDCSTAT050.jsp`,
+      "user-agent": "Mozilla/5.0 fund-analysis collector"
+    },
+    ...options
+  });
+  if (!response.ok) {
+    throw new Error(`KRX finder failed ${response.status} for ${shortCode}`);
+  }
+  const html = await response.text();
+  const pattern = /data-cd='([^']+)' data-tp='([^']+)' data-nm='([^']*)'/g;
+  for (const match of html.matchAll(pattern)) {
+    if (match[2] === shortCode) return match[1];
+  }
+  return "";
+}
+
 export function classifyKrxEtf(row) {
   const text = `${row.name || row.ISU_NM || ""} ${row.indexName || row.IDX_IND_NM || ""}`;
   if (/코스닥/.test(text)) return "코스닥";
@@ -96,6 +157,19 @@ export function classifyKrxEtf(row) {
   if (/미국/.test(text)) return "미국";
   if (/글로벌/.test(text)) return "글로벌";
   return "기타";
+}
+
+function normalizeComponentCode(code, name) {
+  const codeText = cleanText(code);
+  const nameText = cleanText(name);
+  if (!codeText || /현금|예금|원화/.test(nameText)) return "CASH";
+  return codeText;
+}
+
+function inferComponentMarket(stockCode) {
+  if (stockCode === "CASH") return "CASH";
+  if (/^\d{6}$/.test(stockCode)) return "KR";
+  return "GLOBAL";
 }
 
 function normalizeDate(date) {
@@ -111,6 +185,10 @@ function formatDate(value) {
 function toNumber(value) {
   const number = Number(String(value ?? "").replace(/,/g, ""));
   return Number.isFinite(number) ? number : 0;
+}
+
+function cleanText(value) {
+  return String(value ?? "").replace(/\s+/g, " ").trim();
 }
 
 async function fetchJson(url, options = {}) {

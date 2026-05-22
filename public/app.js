@@ -110,6 +110,7 @@ function renderEtfList() {
           <span>${escapeHtml(etf.code)} · ${escapeHtml(etf.manager)} · ${escapeHtml(etf.category)}</span>
           <div class="etf-metrics">
             <span class="category-chip">${escapeHtml(etf.category)}</span>
+            ${etf.hasHoldings === false ? "<span>구성종목 미수집</span>" : ""}
             <span>변경 ${etf.changedCount}</span>
             <span>증가 ${etf.increasedCount}</span>
             <span>감소 ${etf.decreasedCount}</span>

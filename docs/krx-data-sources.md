@@ -18,9 +18,20 @@ The KRX Data System menu contains:
 - `PDF(Portfolio Deposit File)`: `MDC0201030108`
 - `액티브ETF 편입자산현황`: `MDC020103010903`
 
-As of the current probe, the menu loader redirects unauthenticated requests to the KRX login flow. Direct `getJsonData.cmd` calls also return an error page without an authenticated session.
+The ETF PDF page itself is `MDCSTAT050.jsp`, and the composition bld is:
 
-The collector supports `KRX_MDC_COOKIE` for these calls, but the daily ETF PDF bld still needs to be captured from an authenticated browser session.
+- `dbms/MDC/STAT/standard/MDCSTAT05001`
+- Main fields: `COMPST_ISU_CD`, `COMPST_ISU_NM`, `COMPST_ISU_CU1_SHRS`, `VALU_AMT`, `COMPST_AMT`, `COMPST_RTO`
+
+As of the current probe, direct `getJsonData.cmd` calls return `LOGOUT` without an authenticated KRX session.
+
+The collector supports `KRX_MDC_COOKIE` for these calls:
+
+```bash
+KRX_MDC_COOKIE="<cookie from logged-in data.krx.co.kr session>" node scripts/collect-krx-pdf-history.mjs
+```
+
+KoAct full ISIN mappings are stored in `data/krx_etf_codes.csv`, discovered from the KRX ETF finder autocomplete.
 
 ## Recommended Architecture
 

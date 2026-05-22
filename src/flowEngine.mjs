@@ -74,8 +74,15 @@ export function getEtfSummaries(store, filters = {}) {
 
   return getEtfs(store).map((etf) => {
     const flow = getEtfFlow(store, etf.code, { from, to });
+    const holdingDates = [
+      ...new Set(store.holdings.filter((holding) => holding.etfCode === etf.code).map((holding) => holding.date))
+    ].sort();
     return {
       ...etf,
+      hasHoldings: holdingDates.length > 0,
+      holdingDateCount: holdingDates.length,
+      firstHoldingDate: holdingDates[0] || "",
+      lastHoldingDate: holdingDates[holdingDates.length - 1] || "",
       holdingCount: flow.rows.filter((row) => row.currentWeight > 0).length,
       changedCount: flow.rows.filter((row) => row.status !== "유지").length,
       increasedCount: flow.rows.filter((row) => row.status === "증가" || row.status === "신규").length,
