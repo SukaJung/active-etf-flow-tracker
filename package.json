@@ -1,0 +1,13 @@
+{
+  "name": "fund-analysis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "collect:timefolio-history": "node scripts/collect-timefolio-history.mjs",
+    "discover:timefolio": "node scripts/discover-timefolio.mjs",
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,611 @@
+date,etf_code,stock_code,stock_name,market,sector,quantity,weight,value_krw,source_url,collected_at
+2026-03-05,0019K0,190620,ACE 단기통안채,KR,,995,17,100241275,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,122260,KIWOOM 통안채1년,KR,,731,12.76,75285690,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,610064,메리츠 KAP 통안채 6개월 ETN,KR,,1002,9.24,54518820,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,196230,RISE 단기통안채,KR,,421,8.25,48659180,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,CASH,현금,CASH,,0,6.56,38705977,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,NVDA US EQUITY,NVIDIA Corp,GLOBAL,,87,3.92,23123713,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,LITE US EQUITY,Lumentum Holdings Inc,GLOBAL,,21,3.65,21527468,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,SNDK US EQUITY,Sandisk Corp/DE,GLOBAL,,19,2.69,15858506,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,GOOGL US EQUITY,Alphabet Inc,GLOBAL,,33,2.51,14788778,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,TSM US EQUITY,Taiwan Semiconductor Manufacturing Co Ltd,GLOBAL,,27,2.39,14074843,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,BE US EQUITY,Bloom Energy Corp,GLOBAL,,61,2.34,13779175,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,AAPL US EQUITY,Apple Inc,GLOBAL,,34,2.24,13237823,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,CIEN US EQUITY,Ciena Corp,GLOBAL,,26,2.17,12783626,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,GLW US EQUITY,Corning Inc,GLOBAL,,45,1.66,9802927,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,MU US EQUITY,Micron Technology Inc,GLOBAL,,16,1.52,8967737,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,GEV US EQUITY,GE Vernova Inc,GLOBAL,,6,1.26,7457762,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,TMUS US EQUITY,T-Mobile US Inc,GLOBAL,,21,1.15,6774473,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,META US EQUITY,Meta Platforms Inc,GLOBAL,,7,1.15,6769203,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,CRCL US EQUITY,Circle Internet Group Inc,GLOBAL,,43,1.07,6324173,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,VRT US EQUITY,Vertiv Holdings Co,GLOBAL,,17,1.04,6134319,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,ASML US EQUITY,ASML Holding NV,GLOBAL,,3,1.02,6027058,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,COST US EQUITY,Costco Wholesale Corp,GLOBAL,,4,1.01,5950680,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,WDC US EQUITY,Western Digital Corp,GLOBAL,,16,1,5919207,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,SIMO US EQUITY,Silicon Motion Technology Corp,GLOBAL,,32,0.96,5641682,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,CCJ US EQUITY,Cameco Corp,GLOBAL,,32,0.94,5564211,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,BKR US EQUITY,Baker Hughes Co,GLOBAL,,60,0.94,5539292,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,FTAI US EQUITY,FTAI Aviation Ltd,GLOBAL,,13,0.92,5406951,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,TSLA US EQUITY,Tesla Inc,GLOBAL,,9,0.88,5213746,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,AVGO US EQUITY,Broadcom Inc,GLOBAL,,10,0.79,4632906,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,LLY US EQUITY,Eli Lilly & Co,GLOBAL,,3,0.76,4462833,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,MSFT US EQUITY,Microsoft Corp,GLOBAL,,7,0.71,4173970,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,RKLB US EQUITY,Rocket Lab Corp,GLOBAL,,40,0.7,4141036,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,AXTI US EQUITY,AXT Inc,GLOBAL,,63,0.66,3883705,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,AMZN US EQUITY,Amazon.com Inc,GLOBAL,,12,0.63,3697526,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,COHR US EQUITY,Coherent Corp,GLOBAL,,8,0.56,3316253,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,NFLX US EQUITY,Netflix Inc,GLOBAL,,23,0.56,3317169,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,STX US EQUITY,Seagate Technology Holdings PLC,GLOBAL,,6,0.54,3167511,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,AMAT US EQUITY,Applied Materials Inc,GLOBAL,,6,0.53,3111711,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,LRCX US EQUITY,Lam Research Corp,GLOBAL,,9,0.49,2886605,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,TXN US EQUITY,Texas Instruments Inc,GLOBAL,,9,0.46,2692633,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0019K0,AMD US EQUITY,Advanced Micro Devices Inc,GLOBAL,,8,0.38,2255043,https://timeetf.co.kr/pdf_excel.php?idx=10&pdfDate=2026-03-05,2026-05-22T15:50:44.000Z
+2026-03-05,0036D0,LMT US EQUITY,Lockheed Martin Corp,GLOBAL,,35,6.21,34504255,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,CAT US EQUITY,Caterpillar Inc,GLOBAL,,29,5.56,30916381,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,CVX US EQUITY,Chevron Corp,GLOBAL,,106,5.32,29538201,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,NVDA US EQUITY,NVIDIA Corp,GLOBAL,,111,5.31,29502668,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,LITE US EQUITY,Lumentum Holdings Inc,GLOBAL,,24,4.43,24602821,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,COP US EQUITY,ConocoPhillips,GLOBAL,,121,3.81,21170066,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,VLO US EQUITY,Valero Energy Corp,GLOBAL,,65,3.76,20889927,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,TXN US EQUITY,Texas Instruments Inc,GLOBAL,,66,3.55,19745975,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,CENX US EQUITY,Century Aluminum Co,GLOBAL,,238,3.35,18592679,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,AMGN US EQUITY,Amgen Inc,GLOBAL,,32,3.21,17808876,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,XOM US EQUITY,Exxon Mobil Corp,GLOBAL,,78,3.15,17482252,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,MRK US EQUITY,Merck & Co Inc,GLOBAL,,93,2.96,16451053,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,CSCO US EQUITY,Cisco Systems Inc,GLOBAL,,137,2.87,15968823,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,HD US EQUITY,Home Depot Inc/The,GLOBAL,,28,2.73,15166124,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,PM US EQUITY,Philip Morris International Inc,GLOBAL,,56,2.65,14708974,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,SLB US EQUITY,SLB Ltd,GLOBAL,,194,2.5,13912476,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,ABBV US EQUITY,AbbVie Inc,GLOBAL,,37,2.3,12773292,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,KO US EQUITY,Coca-Cola Co/The,GLOBAL,,107,2.26,12532022,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,EOG US EQUITY,EOG Resources Inc,GLOBAL,,65,2.21,12282943,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,WMB US EQUITY,Williams Cos Inc/The,GLOBAL,,108,2.18,12097518,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,TGB US EQUITY,Taseko Mines Ltd,GLOBAL,,1003,2.14,11889447,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,CASH,현금,CASH,,0,1.85,10269673,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,ESH6 Index,S&P500 EMINI FUT MAR 036,GLOBAL,,0,1.81,10074695,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,MO US EQUITY,Altria Group Inc,GLOBAL,,96,1.76,9762760,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,VZ US EQUITY,Verizon Communications Inc,GLOBAL,,119,1.61,8936220,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,GS US EQUITY,Goldman Sachs Group Inc/The,GLOBAL,,7,1.6,8913384,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,CRS US EQUITY,Carpenter Technology Corp,GLOBAL,,15,1.6,8881114,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,JPM US EQUITY,JPMorgan Chase & Co,GLOBAL,,20,1.6,8864876,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,NU US EQUITY,NU Holdings Ltd/Cayman Islands,GLOBAL,,393,1.54,8562963,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,MS US EQUITY,Morgan Stanley,GLOBAL,,34,1.5,8329163,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,BK US EQUITY,Bank of New York Mellon Corp/The,GLOBAL,,46,1.44,8009418,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,BAC US EQUITY,Bank of America Corp,GLOBAL,,106,1.41,7819165,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,BMY US EQUITY,Bristol-Myers Squibb Co,GLOBAL,,85,1.38,7681701,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,SNDK US EQUITY,Sandisk Corp/DE,GLOBAL,,9,1.35,7511924,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,MU US EQUITY,Micron Technology Inc,GLOBAL,,13,1.31,7286287,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,F US EQUITY,Ford Motor Co,GLOBAL,,353,1.19,6617952,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,UPS US EQUITY,United Parcel Service Inc,GLOBAL,,38,1.14,6351704,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,WMT US EQUITY,Walmart Inc,GLOBAL,,26,0.88,4909339,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,BE US EQUITY,Bloom Energy Corp,GLOBAL,,21,0.85,4743650,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,PEP US EQUITY,PepsiCo Inc,GLOBAL,,18,0.79,4381922,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,HSY US EQUITY,Hershey Co/The,GLOBAL,,8,0.5,2765335,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0036D0,HAL US EQUITY,Halliburton Co,GLOBAL,,48,0.45,2498438,https://timeetf.co.kr/pdf_excel.php?idx=18&pdfDate=2026-03-05,2026-05-22T15:50:44.001Z
+2026-03-05,0043Y0,100 HK EQUITY,Minimax Group Inc,GLOBAL,,330,6.65,51186804,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2513 HK EQUITY,Knowledge Atlas Technology JSC Ltd,GLOBAL,,477,6.18,47583154,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,300308 CH EQUITY,Zhongji Innolight Co Ltd,GLOBAL,,355,5.55,42727808,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2383 TT EQUITY,Elite Material Co Ltd,GLOBAL,,389,5.45,41938245,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,300502 CH EQUITY,Eoptolink Technology Inc Ltd,GLOBAL,,511,5.42,41693540,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2408 TT EQUITY,Nanya Technology Corp,GLOBAL,,2850,4.42,33970731,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2454 TT EQUITY,MediaTek Inc,GLOBAL,,375,4.11,31628643,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,1772 HK EQUITY,Ganfeng Lithium Group Co Ltd,GLOBAL,,2829,4.11,31614667,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,6770 TT EQUITY,Powerchip Semiconductor Manufacturing Corp,GLOBAL,,9133,3.76,28944796,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2337 TT EQUITY,Macronix International Co Ltd,GLOBAL,,4662,2.94,22639208,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,3711 TT EQUITY,ASE Technology Holding Co Ltd,GLOBAL,,1254,2.72,20949280,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,9988 HK EQUITY,Alibaba Group Holding Ltd,GLOBAL,,770,2.55,19610178,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,301377 CH EQUITY,Guangdong Dtech Technology Co Ltd,GLOBAL,,470,2.52,19349720,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,688256 CH EQUITY,Cambricon Technologies Corp Ltd,GLOBAL,,77,2.42,18625030,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,688041 CH EQUITY,Hygon Information Technology Co Ltd,GLOBAL,,317,2.12,16309231,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,002050 CH EQUITY,Zhejiang Sanhua Intelligent Controls Co Ltd,GLOBAL,,1580,2.04,15711359,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,1347 HK EQUITY,Hua Hong Semiconductor Ltd,GLOBAL,,940,2.03,15592770,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,9880 HK EQUITY,UBTech Robotics Corp Ltd,GLOBAL,,755,2.01,15462409,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,002028 CH EQUITY,Sieyuan Electric Co Ltd,GLOBAL,,319,1.94,14941166,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,688017 CH EQUITY,Leader Harmonious Drive Systems Co Ltd,GLOBAL,,332,1.93,14854057,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,981 HK EQUITY,Semiconductor Manufacturing International Corp,GLOBAL,,1256,1.93,14842869,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,3037 TT EQUITY,Unimicron Technology Corp,GLOBAL,,654,1.83,14071208,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,HCTH6 Index,HSTECH Futures MAR26,GLOBAL,,0,1.79,13767329,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,3189 TT EQUITY,Kinsus Interconnect Technology Corp,GLOBAL,,908,1.7,13038180,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2345 TT EQUITY,Accton Technology Corp,GLOBAL,,191,1.64,12603593,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,TSM US EQUITY,Taiwan Semiconductor Manufacturing Co Ltd,GLOBAL,,23,1.56,11989681,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,CASH,현금,CASH,,0,1.45,11172827,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,HSAI US EQUITY,Hesai Group,GLOBAL,,293,1.41,10821815,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,603119 CH EQUITY,Zhejiang Rongtai Electric Material Co Ltd,GLOBAL,,504,1.22,9381113,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2432 HK EQUITY,Shenzhen Dobot Corp Ltd,GLOBAL,,1344,1.18,9039620,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,3750 HK EQUITY,Contemporary Amperex Technology Co Ltd,GLOBAL,,89,1.06,8188792,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,002371 CH EQUITY,NAURA Technology Group Co Ltd,GLOBAL,,81,1,7714945,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,700 HK EQUITY,Tencent Holdings Ltd,GLOBAL,,80,1,7715901,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,9888 HK EQUITY,Baidu Inc,GLOBAL,,333,0.96,7379775,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,9660 HK EQUITY,Horizon Robotics,GLOBAL,,5132,0.94,7223436,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,PONY US EQUITY,Pony AI Inc,GLOBAL,,372,0.92,7089480,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,3481 TT EQUITY,Innolux Corp,GLOBAL,,5479,0.86,6607106,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2382 TT EQUITY,Quanta Computer Inc,GLOBAL,,466,0.83,6377403,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,300124 CH EQUITY,Shenzhen Inovance Technology Co Ltd,GLOBAL,,431,0.83,6349601,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,002865 CH EQUITY,Hainan Drinda New Energy Technology Co Ltd,GLOBAL,,353,0.81,6256257,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,600111 CH EQUITY,China Northern Rare Earth Group High-Tech Co Ltd,GLOBAL,,483,0.75,5735024,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,1024 HK EQUITY,Kuaishou Technology,GLOBAL,,490,0.73,5577685,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,3034 TT EQUITY,Novatek Microelectronics Corp,GLOBAL,,316,0.72,5572775,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,2344 TT EQUITY,Winbond Electronics Corp,GLOBAL,,845,0.57,4417554,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,1810 HK EQUITY,Xiaomi Corp,GLOBAL,,643,0.5,3836401,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,603986 CH EQUITY,GigaDevice Semiconductor Inc,GLOBAL,,63,0.48,3670163,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0043Y0,301200 CH EQUITY,Shenzhen Hans CNC Technology Co Ltd,GLOBAL,,119,0.48,3660987,https://timeetf.co.kr/pdf_excel.php?idx=19&pdfDate=2026-03-05,2026-05-22T15:50:44.002Z
+2026-03-05,0113D0,385720,TIME 코스피액티브,KR,,3674,12.61,68667060,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,456600,TIME 글로벌AI인공지능액티브,KR,,1358,9.66,52629290,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,0043Y0,TIME 차이나AI테크액티브,GLOBAL,,3011,8.09,44065985,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,478150,TIME 글로벌우주테크&방산액티브,KR,,1881,7.86,42811560,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,VT US EQUITY,Vanguard Total World Stock ETF,GLOBAL,,193,7.54,41037946,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,426030,TIME 미국나스닥100액티브,KR,,784,5.25,28568960,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,IAU US EQUITY,iShares Gold Trust,GLOBAL,,197,5.12,27894629,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,426020,TIME 미국S&P500액티브,KR,,970,5.11,27848700,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,0060H0,TIGER 토탈월드스탁액티브,GLOBAL,,2217,4.9,26659425,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,411060,ACE KRX금현물,KR,,682,4.25,23164130,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,IYK US EQUITY,iShares U.S. Consumer Staples ETF,GLOBAL,,194,3.97,21610446,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,CASH,현금,CASH,,0,3.4,18493883,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,SOXX US EQUITY,iShares Semiconductor ETF,GLOBAL,,36,3.27,17791280,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,ESH6 Index,S&P500 EMINI FUT MAR 036,GLOBAL,,0,2.78,15112043,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,494180,TIME 글로벌소비트렌드액티브,KR,,889,2.21,12059285,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,XME US EQUITY,State Street SPDR S&P Metals & Mining ETF,GLOBAL,,67,2.13,11599625,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,474800,KIWOOM 미국원유에너지기업,KR,,706,1.96,10695900,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,463050,TIME K바이오액티브,KR,,618,1.96,10685220,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,485810,TIME 글로벌바이오액티브,KR,,884,1.68,9171500,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,0036D0,TIME 미국배당다우존스액티브,GLOBAL,,727,1.47,7997000,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,241180,TIGER 일본니케이225,KR,,229,1.27,6916945,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,COPX US EQUITY,Global X Copper Miners ETF,GLOBAL,,42,0.99,5395274,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,102970,KODEX 증권,KR,,198,0.84,4554990,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,453640,KODEX 미국S&P500헬스케어,KR,,271,0.69,3749285,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,0019K0,TIME 미국나스닥100채권혼합50액티브,GLOBAL,,293,0.63,3429565,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,0113D0,385710,TIME K이노베이션액티브,KR,,183,0.37,2027640,https://timeetf.co.kr/pdf_excel.php?idx=22&pdfDate=2026-03-05,2026-05-22T15:50:44.003Z
+2026-03-05,385710,277810,레인보우로보틱스,KR,,140,8.86,98560000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,440110,파두,KR,,1450,7.1,79025000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,099320,쎄트렉아이,KR,,480,6.54,72816000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,006400,삼성SDI,KR,,204,6.44,71604000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,005490,POSCO홀딩스,KR,,190,5.49,61085000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,096770,SK이노베이션,KR,,549,5.38,59841000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,126340,비나텍,KR,,500,4.73,52600000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,352820,하이브,KR,,140,4.11,45780000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,281740,레이크머티리얼즈,KR,,2500,4.04,45000000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,462350,이노스페이스,KR,,3103,3.91,43473030,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,058610,에스피지,KR,,400,3.9,43360000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,108490,로보티즈,KR,,200,3.73,41500000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,189300,인텔리안테크,KR,,400,3.6,40000000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,298380,에이비엘바이오,KR,,259,3.56,39601100,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,012510,더존비즈온,KR,,300,3.19,35520000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,036570,엔씨소프트,KR,,180,3.16,35208000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,373220,LG에너지솔루션,KR,,99,3.09,34402500,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,196170,알테오젠,KR,,100,2.98,33200000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,100790,미래에셋벤처투자,KR,,1504,2.39,26620800,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,259960,크래프톤,KR,,100,1.9,21100000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,001430,세아베스틸지주,KR,,349,1.84,20416500,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,290650,엘앤씨바이오,KR,,250,1.7,18950000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,251270,넷마블,KR,,399,1.64,18254250,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,086520,에코프로,KR,,132,1.59,17661600,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,457190,이수스페셜티케미컬,KR,,200,1.53,17000000,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,068270,셀트리온,KR,,84,1.49,16581600,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,488900,비츠로넥스텍,KR,,1023,1.36,15130170,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385710,CASH,현금,CASH,,0,0.76,8444538,https://timeetf.co.kr/pdf_excel.php?idx=17&pdfDate=2026-03-05,2026-05-22T15:50:44.004Z
+2026-03-05,385720,000660,SK하이닉스,KR,,525,23.83,445725000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,005930,삼성전자,KR,,2320,21.36,399504000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,005380,현대차,KR,,197,5.28,98697000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,440110,파두,KR,,1497,4.36,81586500,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,402340,SK스퀘어,KR,,150,4.07,76050000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,006800,미래에셋증권,KR,,1200,3.63,67800000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,000150,두산,KR,,69,3.55,66447000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,012450,한화에어로스페이스,KR,,50,3.54,66150000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,277810,레인보우로보틱스,KR,,80,3.01,56320000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,267270,HD건설기계,KR,,449,2.84,53116700,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,001040,CJ,KR,,170,1.71,31892000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,006400,삼성SDI,KR,,90,1.69,31590000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,034020,두산에너빌리티,KR,,383,1.65,30869800,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,003230,삼양식품,KR,,29,1.61,30160000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,329180,HD현대중공업,KR,,59,1.61,30149000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,032830,삼성생명,KR,,150,1.58,29625000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,058610,에스피지,KR,,262,1.52,28400800,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,000270,기아,KR,,180,1.51,28206000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,298040,효성중공업,KR,,12,1.47,27564000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,034730,SK,KR,,79,1.39,26070000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,017670,SK텔레콤,KR,,352,1.32,24745600,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,010120,LS ELECTRIC,KR,,39,1.31,24414000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,047810,한국항공우주,KR,,150,1.27,23775000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,457190,이수스페셜티케미컬,KR,,268,1.22,22780000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,010130,고려아연,KR,,12,1.05,19584000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,CASH,현금,CASH,,0,0.95,17809044,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,009150,삼성전기,KR,,44,0.85,15950000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,385720,373220,LG에너지솔루션,KR,,44,0.82,15290000,https://timeetf.co.kr/pdf_excel.php?idx=11&pdfDate=2026-03-05,2026-05-22T15:50:44.005Z
+2026-03-05,404120,005930,삼성전자,KR,,1220,9.87,210084000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,000660,SK하이닉스,KR,,235,9.38,199515000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,009830,한화솔루션,KR,,4800,9.01,191760000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,005380,현대차,KR,,345,8.12,172845000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,010120,LS ELECTRIC,KR,,270,7.94,169020000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,006400,삼성SDI,KR,,420,6.93,147420000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,083650,비에이치아이,KR,,1700,5.95,126650000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,000880,한화,KR,,950,5.06,107635000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,000270,기아,KR,,600,4.42,94020000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,100840,SNT에너지,KR,,2100,3.54,75285000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,329180,HD현대중공업,KR,,137,3.29,70007000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,012330,현대모비스,KR,,170,3.19,67830000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,005290,동진쎄미켐,KR,,1500,3.18,67725000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,010130,고려아연,KR,,40,3.07,65280000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,450080,에코프로머티,KR,,1000,2.6,55300000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,062040,산일전기,KR,,402,2.42,51456000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,357780,솔브레인,KR,,117,2.01,42822000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,005090,SGC에너지,KR,,1000,1.84,39100000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,171090,선익시스템,KR,,350,1.79,38115000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,028260,삼성물산,KR,,120,1.53,32640000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,348370,엔켐,KR,,584,1.52,32236800,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,005490,POSCO홀딩스,KR,,92,1.39,29578000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,CASH,현금,CASH,,0,1.11,23593634,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,404120,281740,레이크머티리얼즈,KR,,1000,0.85,18000000,https://timeetf.co.kr/pdf_excel.php?idx=16&pdfDate=2026-03-05,2026-05-22T15:50:44.006Z
+2026-03-05,410870,352820,하이브,KR,,300,9.05,98100000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,263750,펄어비스,KR,,1500,7.47,81000000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,226950,올릭스,KR,,400,6.03,65360000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,004170,신세계,KR,,200,5.9,64000000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,290650,엘앤씨바이오,KR,,800,5.59,60640000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,145020,휴젤,KR,,250,5.4,58500000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,001040,CJ,KR,,300,5.19,56280000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,006730,서부T&D,KR,,4000,5,54160000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,278470,에이피알,KR,,200,4.93,53400000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,122870,와이지엔터테인먼트,KR,,800,4.62,50080000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,035900,JYP Ent.,KR,,800,4.29,46480000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,041510,에스엠,KR,,400,3.54,38360000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,023530,롯데쇼핑,KR,,400,3.4,36840000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,042520,한스바이오메드,KR,,800,3.15,34200000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,035760,CJ ENM,KR,,500,2.81,30450000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,214450,파마리서치,KR,,100,2.66,28800000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,241710,코스메카코리아,KR,,400,2.61,28320000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,123330,제닉,KR,,1500,2.29,24855000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,214150,클래시스,KR,,500,2.27,24625000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,124500,아이티센글로벌,KR,,500,2.21,23950000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,003230,삼양식품,KR,,20,1.92,20800000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,253450,스튜디오드래곤,KR,,500,1.73,18750000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,499790,GS피앤엘,KR,,400,1.67,18120000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,403850,더핑크퐁컴퍼니,KR,,1000,1.56,16900000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,483650,달바글로벌,KR,,100,1.31,14150000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,CASH,현금,CASH,,0,1.3,14125098,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,081660,미스토홀딩스,KR,,300,1.3,14100000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,410870,318060,그래피,KR,,200,0.82,8840000,https://timeetf.co.kr/pdf_excel.php?idx=1&pdfDate=2026-03-05,2026-05-22T15:50:44.007Z
+2026-03-05,426020,ESH6 Index,S&P500 EMINI FUT MAR 036,GLOBAL,,0,8.65,50373479,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,NVDA US EQUITY,NVIDIA Corp,GLOBAL,,135,6.16,35881624,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,GOOGL US EQUITY,Alphabet Inc,GLOBAL,,63,4.85,28233122,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,SPY US EQUITY,State Street SPDR S&P 500 ETF Trust,GLOBAL,,26,4.49,26111881,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,AAPL US EQUITY,Apple Inc,GLOBAL,,54,3.61,21024778,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,TSM US EQUITY,Taiwan Semiconductor Manufacturing Co Ltd,GLOBAL,,38,3.4,19809039,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,LITE US EQUITY,Lumentum Holdings Inc,GLOBAL,,18,3.17,18452116,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,CAT US EQUITY,Caterpillar Inc,GLOBAL,,17,3.11,18123395,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,JNJ US EQUITY,Johnson & Johnson,GLOBAL,,45,2.82,16391355,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,BRK/B US EQUITY,Berkshire Hathaway Inc,GLOBAL,,23,2.81,16343423,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,GEV US EQUITY,GE Vernova Inc,GLOBAL,,11,2.35,13672564,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,CVX US EQUITY,Chevron Corp,GLOBAL,,47,2.25,13097126,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,CASH,현금,CASH,,0,2.25,13071178,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,AMZN US EQUITY,Amazon.com Inc,GLOBAL,,41,2.17,12633216,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,MSFT US EQUITY,Microsoft Corp,GLOBAL,,20,2.05,11925629,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,META US EQUITY,Meta Platforms Inc,GLOBAL,,11,1.83,10637320,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,XOM US EQUITY,Exxon Mobil Corp,GLOBAL,,47,1.81,10534177,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,LLY US EQUITY,Eli Lilly & Co,GLOBAL,,7,1.79,10413277,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,HII US EQUITY,Huntington Ingalls Industries Inc,GLOBAL,,16,1.79,10400242,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,BE US EQUITY,Bloom Energy Corp,GLOBAL,,44,1.71,9939077,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,VRT US EQUITY,Vertiv Holdings Co,GLOBAL,,27,1.67,9742742,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,MRK US EQUITY,Merck & Co Inc,GLOBAL,,55,1.67,9729117,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,GLW US EQUITY,Corning Inc,GLOBAL,,41,1.53,8931556,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,JPM US EQUITY,JPMorgan Chase & Co,GLOBAL,,19,1.45,8421632,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,NEE US EQUITY,NextEra Energy Inc,GLOBAL,,61,1.43,8337562,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,CIEN US EQUITY,Ciena Corp,GLOBAL,,16,1.35,7866846,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,TSLA US EQUITY,Tesla Inc,GLOBAL,,13,1.29,7530967,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,SNDK US EQUITY,Sandisk Corp/DE,GLOBAL,,9,1.29,7511924,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,COST US EQUITY,Costco Wholesale Corp,GLOBAL,,5,1.28,7438350,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,LMT US EQUITY,Lockheed Martin Corp,GLOBAL,,7,1.19,6900851,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,TPR US EQUITY,Tapestry Inc,GLOBAL,,30,1.18,6838644,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,MU US EQUITY,Micron Technology Inc,GLOBAL,,12,1.16,6725803,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,VZ US EQUITY,Verizon Communications Inc,GLOBAL,,87,1.12,6533203,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,INSW US EQUITY,International Seaways Inc,GLOBAL,,56,1.07,6250466,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,FTAI US EQUITY,FTAI Aviation Ltd,GLOBAL,,15,1.07,6238790,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,ALB US EQUITY,Albemarle Corp,GLOBAL,,25,1.04,6079360,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,ASML US EQUITY,ASML Holding NV,GLOBAL,,3,1.04,6027058,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,AVGO US EQUITY,Broadcom Inc,GLOBAL,,13,1.03,6022777,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,KO US EQUITY,Coca-Cola Co/The,GLOBAL,,50,1.01,5856085,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,VICR US EQUITY,Vicor Corp,GLOBAL,,19,0.97,5664814,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,NFLX US EQUITY,Netflix Inc,GLOBAL,,38,0.94,5480540,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,LIN US EQUITY,Linde PLC,GLOBAL,,7,0.89,5184060,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,LRCX US EQUITY,Lam Research Corp,GLOBAL,,16,0.88,5131743,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,SIMO US EQUITY,Silicon Motion Technology Corp,GLOBAL,,28,0.85,4936471,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,GE US EQUITY,General Electric Co,GLOBAL,,10,0.85,4932574,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,BKR US EQUITY,Baker Hughes Co,GLOBAL,,50,0.79,4616077,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,T US EQUITY,AT&T Inc,GLOBAL,,108,0.79,4570846,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,PG US EQUITY,Procter & Gamble Co/The,GLOBAL,,18,0.73,4244015,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,H US EQUITY,Hyatt Hotels Corp,GLOBAL,,17,0.71,4106109,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,FCX US EQUITY,Freeport-McMoRan Inc,GLOBAL,,41,0.68,3968571,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,WMT US EQUITY,Walmart Inc,GLOBAL,,21,0.68,3965235,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,AMD US EQUITY,Advanced Micro Devices Inc,GLOBAL,,14,0.68,3946325,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,V US EQUITY,Visa Inc,GLOBAL,,7,0.57,3315264,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,VLO US EQUITY,Valero Energy Corp,GLOBAL,,10,0.55,3213835,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,WFC US EQUITY,Wells Fargo & Co,GLOBAL,,20,0.42,2436615,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,TXN US EQUITY,Texas Instruments Inc,GLOBAL,,8,0.41,2393451,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,CSCO US EQUITY,Cisco Systems Inc,GLOBAL,,20,0.4,2331215,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426020,UNH US EQUITY,UnitedHealth Group Inc,GLOBAL,,4,0.29,1707727,https://timeetf.co.kr/pdf_excel.php?idx=5&pdfDate=2026-03-05,2026-05-22T15:50:44.008Z
+2026-03-05,426030,LITE US EQUITY,Lumentum Holdings Inc,GLOBAL,,72,9.9,73808464,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,NVDA US EQUITY,NVIDIA Corp,GLOBAL,,218,7.77,57942178,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,SNDK US EQUITY,Sandisk Corp/DE,GLOBAL,,48,5.37,40063595,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,CIEN US EQUITY,Ciena Corp,GLOBAL,,79,5.21,38842556,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,GOOGL US EQUITY,Alphabet Inc,GLOBAL,,86,5.17,38540452,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,BE US EQUITY,Bloom Energy Corp,GLOBAL,,145,4.39,32753777,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,TSM US EQUITY,Taiwan Semiconductor Manufacturing Co Ltd,GLOBAL,,59,4.13,30756139,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,CRCL US EQUITY,Circle Internet Group Inc,GLOBAL,,184,3.63,27061580,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,GLW US EQUITY,Corning Inc,GLOBAL,,118,3.45,25705454,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,SIMO US EQUITY,Silicon Motion Technology Corp,GLOBAL,,143,3.38,25211266,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,NQH6 Index,NASDAQ 100 E-MINI INDEX MAR 2026,GLOBAL,,0,2.94,21926662,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,CASH,현금,CASH,,0,2.84,21199823,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,GEV US EQUITY,GE Vernova Inc,GLOBAL,,15,2.5,18644406,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,MU US EQUITY,Micron Technology Inc,GLOBAL,,30,2.26,16814508,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,AXTI US EQUITY,AXT Inc,GLOBAL,,271,2.24,16706096,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,CCJ US EQUITY,Cameco Corp,GLOBAL,,91,2.12,15823225,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,TSEM US EQUITY,Tower Semiconductor Ltd,GLOBAL,,78,1.94,14453976,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,TMUS US EQUITY,T-Mobile US Inc,GLOBAL,,44,1.9,14194135,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,FTAI US EQUITY,FTAI Aviation Ltd,GLOBAL,,33,1.84,13725338,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,VRT US EQUITY,Vertiv Holdings Co,GLOBAL,,38,1.84,13712008,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,ASTS US EQUITY,AST SpaceMobile Inc,GLOBAL,,99,1.82,13544607,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,COIN US EQUITY,Coinbase Global Inc,GLOBAL,,44,1.59,11844792,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,MSTR US EQUITY,Strategy Inc,GLOBAL,,60,1.58,11751732,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,UUUU US EQUITY,Energy Fuels Inc/Canada,GLOBAL,,340,1.41,10484858,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,LLY US EQUITY,Eli Lilly & Co,GLOBAL,,7,1.4,10413277,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,WDC US EQUITY,Western Digital Corp,GLOBAL,,28,1.39,10358613,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,TSLA US EQUITY,Tesla Inc,GLOBAL,,17,1.32,9848187,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,RKLB US EQUITY,Rocket Lab Corp,GLOBAL,,95,1.32,9834961,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,BABA US EQUITY,Alibaba Group Holding Ltd,GLOBAL,,47,1.26,9407424,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,META US EQUITY,Meta Platforms Inc,GLOBAL,,9,1.17,8703261,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,STX US EQUITY,Seagate Technology Holdings PLC,GLOBAL,,16,1.13,8446698,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,ASML US EQUITY,ASML Holding NV,GLOBAL,,4,1.08,8036078,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,IPGP US EQUITY,IPG Photonics Corp,GLOBAL,,40,1.04,7774850,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,INTC US EQUITY,Intel Corp,GLOBAL,,120,1.02,7634906,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,COHR US EQUITY,Coherent Corp,GLOBAL,,18,1,7461570,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,AAOI US EQUITY,Applied Optoelectronics Inc,GLOBAL,,52,0.98,7318527,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,AVGO US EQUITY,Broadcom Inc,GLOBAL,,15,0.93,6949359,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,AMZN US EQUITY,Amazon.com Inc,GLOBAL,,22,0.91,6778798,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,AAPL US EQUITY,Apple Inc,GLOBAL,,16,0.84,6229564,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,AMAT US EQUITY,Applied Materials Inc,GLOBAL,,11,0.77,5704804,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,LRCX US EQUITY,Lam Research Corp,GLOBAL,,17,0.73,5452477,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,426030,MSFT US EQUITY,Microsoft Corp,GLOBAL,,6,0.48,3577688,https://timeetf.co.kr/pdf_excel.php?idx=2&pdfDate=2026-03-05,2026-05-22T15:50:44.009Z
+2026-03-05,441800,000660,SK하이닉스,KR,,115,19.63,97635000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,005930,삼성전자,KR,,497,17.2,85583400,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,006800,미래에셋증권,KR,,501,5.69,28306500,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,071050,한국금융지주,KR,,80,3.32,16520000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,039490,키움증권,KR,,40,3,14900000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,003530,한화투자증권,KR,,2318,2.93,14580220,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,017670,SK텔레콤,KR,,200,2.83,14060000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,175330,JB금융지주,KR,,481,2.74,13612300,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,316140,우리금융지주,KR,,427,2.73,13578600,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,000150,두산,KR,,14,2.71,13482000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,024110,기업은행,KR,,598,2.69,13395200,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,055550,신한지주,KR,,150,2.68,13320000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,138930,BNK금융지주,KR,,752,2.67,13265280,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,016360,삼성증권,KR,,150,2.65,13200000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,005940,NH투자증권,KR,,452,2.62,13017600,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,086790,하나금융지주,KR,,119,2.52,12554500,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,138040,메리츠금융지주,KR,,110,2.43,12078000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,003230,삼양식품,KR,,10,2.09,10400000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,005380,현대차,KR,,20,2.01,10020000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,105560,KB금융,KR,,70,1.94,9639000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,001040,CJ,KR,,49,1.85,9192400,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,010950,S-Oil,KR,,69,1.76,8728500,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,033780,KT&G,KR,,50,1.52,7580000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,005387,현대차2우B,KR,,25,1.23,6112500,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,000880,한화,KR,,48,1.09,5438400,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,030200,KT,KR,,99,1.09,5435100,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,032830,삼성생명,KR,,25,0.99,4937500,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,034730,SK,KR,,14,0.93,4620000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,CASH,현금,CASH,,0,0.88,4381964,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,017800,현대엘리베이터,KR,,50,0.82,4080000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,441800,028260,삼성물산,KR,,14,0.77,3808000,https://timeetf.co.kr/pdf_excel.php?idx=12&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,456600,SNDK US EQUITY,Sandisk Corp/DE,GLOBAL,,58,6.1,48410178,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.010Z
+2026-03-05,456600,000660,SK하이닉스,KR,,57,6.1,48393000,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,BE US EQUITY,Bloom Energy Corp,GLOBAL,,204,5.81,46081177,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,CIEN US EQUITY,Ciena Corp,GLOBAL,,85,5.27,41792624,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,NVDA US EQUITY,NVIDIA Corp,GLOBAL,,156,5.23,41463210,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,GOOG US EQUITY,Alphabet Inc,GLOBAL,,70,3.95,31368069,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,LITE US EQUITY,Lumentum Holdings Inc,GLOBAL,,30,3.88,30753526,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,GEV US EQUITY,GE Vernova Inc,GLOBAL,,24,3.76,29831049,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,COHR US EQUITY,Coherent Corp,GLOBAL,,70,3.66,29017220,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,CASH,현금,CASH,,0,3.08,24396686,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,TSM US EQUITY,Taiwan Semiconductor Manufacturing Co Ltd,GLOBAL,,46,3.02,23979363,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,CCJ US EQUITY,Cameco Corp,GLOBAL,,130,2.85,22604607,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,0043Y0,TIME 차이나AI테크액티브,GLOBAL,,1478,2.73,21630530,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,SIMO US EQUITY,Silicon Motion Technology Corp,GLOBAL,,109,2.42,19216979,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,1772 HK EQUITY,Ganfeng Lithium Group Co Ltd,GLOBAL,,1697,2.39,18964330,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,WDC US EQUITY,Western Digital Corp,GLOBAL,,45,2.1,16647771,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,STX US EQUITY,Seagate Technology Holdings PLC,GLOBAL,,31,2.06,16365477,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,ASML US EQUITY,ASML Holding NV,GLOBAL,,8,2.03,16072157,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,RKLB US EQUITY,Rocket Lab Corp,GLOBAL,,153,2,15839463,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,440110,파두,KR,,285,1.96,15532500,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,CRCL US EQUITY,Circle Internet Group Inc,GLOBAL,,105,1.95,15442749,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,006400,삼성SDI,KR,,43,1.9,15093000,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,META US EQUITY,Meta Platforms Inc,GLOBAL,,14,1.71,13538407,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,INTC US EQUITY,Intel Corp,GLOBAL,,211,1.69,13424710,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,COIN US EQUITY,Coinbase Global Inc,GLOBAL,,49,1.66,13190791,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,MSTR US EQUITY,Strategy Inc,GLOBAL,,65,1.61,12731044,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,034020,두산에너빌리티,KR,,153,1.55,12331800,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,TSLA US EQUITY,Tesla Inc,GLOBAL,,20,1.46,11586103,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,9988 HK EQUITY,Alibaba Group Holding Ltd,GLOBAL,,453,1.45,11536897,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,TSEM US EQUITY,Tower Semiconductor Ltd,GLOBAL,,62,1.45,11489057,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,UUUU US EQUITY,Energy Fuels Inc/Canada,GLOBAL,,371,1.44,11440830,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,VRT US EQUITY,Vertiv Holdings Co,GLOBAL,,30,1.36,10825269,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,AXTI US EQUITY,AXT Inc,GLOBAL,,172,1.34,10603131,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,267260,HD현대일렉트릭,KR,,12,1.32,10452000,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,UEC US EQUITY,Uranium Energy Corp,GLOBAL,,480,1.3,10316866,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,010120,LS ELECTRIC,KR,,16,1.26,10016000,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,IPGP US EQUITY,IPG Photonics Corp,GLOBAL,,43,1.05,8357963,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,AAOI US EQUITY,Applied Optoelectronics Inc,GLOBAL,,57,1.01,8022231,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,AMZN US EQUITY,Amazon.com Inc,GLOBAL,,25,0.97,7703180,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,MSFT US EQUITY,Microsoft Corp,GLOBAL,,12,0.9,7155377,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,ASTS US EQUITY,AST SpaceMobile Inc,GLOBAL,,45,0.78,6156639,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,456600,009150,삼성전기,KR,,10,0.46,3625000,https://timeetf.co.kr/pdf_excel.php?idx=6&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,000250,삼천당제약,KR,,170,12.67,109650000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,298380,에이비엘바이오,KR,,500,8.84,76450000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,226950,올릭스,KR,,451,8.52,73693400,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,068270,셀트리온,KR,,312,7.12,61588800,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,196170,알테오젠,KR,,100,3.84,33200000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,397030,에이프릴바이오,KR,,599,3.83,33124700,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,128940,한미약품,KR,,69,3.81,32982000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,237690,에스티팜,KR,,250,3.8,32875000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,456160,지투지바이오,KR,,300,2.91,25200000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,389470,인벤티지랩,KR,,300,2.81,24300000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,141080,리가켐바이오,KR,,149,2.79,24123100,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,476830,알지노믹스,KR,,200,2.69,23260000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,068760,셀트리온제약,KR,,399,2.66,23022300,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,310210,보로노이,KR,,80,2.55,22040000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,475830,오름테라퓨틱,KR,,199,2.39,20696000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,458870,씨어스테크놀로지,KR,,171,2.15,18639000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,028300,HLB,KR,,397,2.1,18142900,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,039200,오스코텍,KR,,301,1.62,13996500,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,950160,코오롱티슈진,KR,,151,1.59,13756100,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,207940,삼성바이오로직스,KR,,9,1.58,13644000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,491000,리브스메드,KR,,200,1.55,13440000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,087010,펩트론,KR,,59,1.5,12980000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,249420,일동제약,KR,,399,1.37,11850300,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,140410,메지온,KR,,100,1.34,11570000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,145020,휴젤,KR,,49,1.33,11466000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,214370,케어젠,KR,,100,1.23,10650000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,0009K0,에임드바이오,GLOBAL,,200,1.19,10260000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,098460,고영,KR,,401,1.18,10245550,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,0126Z0,삼성에피스홀딩스,GLOBAL,,19,1.15,9975000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,318060,그래피,KR,,200,1.02,8840000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,214450,파마리서치,KR,,29,0.97,8352000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,174900,앱클론,KR,,150,0.91,7890000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,290650,엘앤씨바이오,KR,,100,0.88,7580000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,347850,디앤디파마텍,KR,,98,0.79,6860000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,078160,메디포스트,KR,,300,0.64,5550000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,475960,토모큐브,KR,,100,0.63,5420000,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,009420,한올바이오파마,KR,,98,0.56,4821600,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,195940,HK이노엔,KR,,101,0.53,4600550,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,007390,네이처셀,KR,,203,0.43,3684450,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,001060,JW중외제약,KR,,101,0.35,3035050,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,085660,차바이오텍,KR,,99,0.2,1709730,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,463050,CASH,현금,CASH,,0,0.02,187497,https://timeetf.co.kr/pdf_excel.php?idx=13&pdfDate=2026-03-05,2026-05-22T15:50:44.011Z
+2026-03-05,478150,RTX US EQUITY,RTX Corp,GLOBAL,,280,7.42,85362150,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,HON US EQUITY,Honeywell International Inc,GLOBAL,,218,6.82,78473758,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,GE US EQUITY,General Electric Co,GLOBAL,,154,6.6,75961650,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,RKLB US EQUITY,Rocket Lab Corp,GLOBAL,,726,6.53,75159807,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,NOC US EQUITY,Northrop Grumman Corp,GLOBAL,,49,4.77,54909310,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,HII US EQUITY,Huntington Ingalls Industries Inc,GLOBAL,,79,4.46,51351196,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,HWM US EQUITY,Howmet Aerospace Inc,GLOBAL,,133,4.42,50819247,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,LMT US EQUITY,Lockheed Martin Corp,GLOBAL,,51,4.37,50277630,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,RRU GY EQUITY,Rolls-Royce Holdings PLC,GLOBAL,,1938,4.33,49777254,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,GD US EQUITY,General Dynamics Corp,GLOBAL,,74,3.46,39839390,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,PL US EQUITY,Planet Labs PBC,GLOBAL,,1000,3.25,37347860,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,LHX US EQUITY,L3Harris Technologies Inc,GLOBAL,,67,3.16,36397187,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,MOG/A US EQUITY,Moog Inc,GLOBAL,,72,3.14,36169261,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,BSP GY EQUITY,BAE Systems PLC,GLOBAL,,774,2.92,33628920,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,012450,한화에어로스페이스,KR,,25,2.87,33075000,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,7011 JP EQUITY,Mitsubishi Heavy Industries Ltd,GLOBAL,,625,2.51,28844765,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,KTOS US EQUITY,Kratos Defense & Security Solutions Inc,GLOBAL,,211,2.41,27705985,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,TER US EQUITY,Teradyne Inc,GLOBAL,,51,1.99,22903567,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,BWXT US EQUITY,BWX Technologies Inc,GLOBAL,,70,1.85,21269237,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,TDY US EQUITY,Teledyne Technologies Inc,GLOBAL,,20,1.76,20260845,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,7012 JP EQUITY,Kawasaki Heavy Industries Ltd,GLOBAL,,121,1.7,19611018,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,FTAI US EQUITY,FTAI Aviation Ltd,GLOBAL,,47,1.7,19548209,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,ASTS US EQUITY,AST SpaceMobile Inc,GLOBAL,,128,1.52,17512219,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,CRS US EQUITY,Carpenter Technology Corp,GLOBAL,,29,1.49,17170154,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,272210,한화시스템,KR,,144,1.45,16704000,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,CW US EQUITY,Curtiss-Wright Corp,GLOBAL,,16,1.44,16580442,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,RHM GY EQUITY,Rheinmetall AG,GLOBAL,,6,1.41,16254502,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,AIR FP EQUITY,Airbus SE,GLOBAL,,53,1.39,15941174,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,SAF FP EQUITY,Safran SA,GLOBAL,,28,1.34,15434919,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,006800,미래에셋증권,KR,,241,1.18,13616500,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,SAABB SS EQUITY,Saab AB,GLOBAL,,128,1.14,13136320,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,CASH,현금,CASH,,0,1.02,11724626,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,BA US EQUITY,Boeing Co/The,GLOBAL,,35,1.01,11579608,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,VICR US EQUITY,Vicor Corp,GLOBAL,,36,0.93,10733332,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,099320,쎄트렉아이,KR,,69,0.91,10467300,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,277810,레인보우로보틱스,KR,,11,0.67,7744000,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,478150,218410,RFHIC,KR,,130,0.64,7410000,https://timeetf.co.kr/pdf_excel.php?idx=20&pdfDate=2026-03-05,2026-05-22T15:50:44.012Z
+2026-03-05,485810,LLY US EQUITY,Eli Lilly & Co,GLOBAL,,76,21.45,113058437,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,CASH,현금,CASH,,0,4.7,24770451,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,JNJ US EQUITY,Johnson & Johnson,GLOBAL,,63,4.35,22947898,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,NVS US EQUITY,Novartis AG,GLOBAL,,86,3.95,20843176,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,TEVA US EQUITY,Teva Pharmaceutical Industries Ltd,GLOBAL,,409,3.7,19489560,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,GILD US EQUITY,Gilead Sciences Inc,GLOBAL,,88,3.64,19203944,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,NTRA US EQUITY,Natera Inc,GLOBAL,,59,3.42,18032314,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,BIIB US EQUITY,Biogen Inc,GLOBAL,,65,3.35,17657271,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,ARWR US EQUITY,Arrowhead Pharmaceuticals Inc,GLOBAL,,182,3.27,17221644,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,NVO US EQUITY,Novo Nordisk A/S,GLOBAL,,302,3.1,16343482,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,GPCR US EQUITY,Structure Therapeutics Inc,GLOBAL,,174,3.07,16191094,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,REGN US EQUITY,Regeneron Pharmaceuticals Inc,GLOBAL,,14,3.01,15844408,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,TMO US EQUITY,Thermo Fisher Scientific Inc,GLOBAL,,21,2.99,15751201,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,MRK US EQUITY,Merck & Co Inc,GLOBAL,,89,2.99,15743481,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,MRNA US EQUITY,Moderna Inc,GLOBAL,,200,2.79,14711809,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,IONS US EQUITY,Ionis Pharmaceuticals Inc,GLOBAL,,123,2.71,14282500,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,000250,삼천당제약,KR,,22,2.69,14190000,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,RVTY US EQUITY,Revvity Inc,GLOBAL,,100,2.69,14164139,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,ALNY US EQUITY,Alnylam Pharmaceuticals Inc,GLOBAL,,28,2.5,13170951,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,ABBV US EQUITY,AbbVie Inc,GLOBAL,,36,2.36,12428068,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,AMGN US EQUITY,Amgen Inc,GLOBAL,,21,2.22,11687075,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,MEDP US EQUITY,Medpace Holdings Inc,GLOBAL,,17,2.22,11678897,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,EXEL US EQUITY,Exelixis Inc,GLOBAL,,185,2.11,11125971,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,TERN US EQUITY,Terns Pharmaceuticals Inc,GLOBAL,,181,2.1,11091148,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,456160,지투지바이오,KR,,126,2.01,10584000,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,GSK US EQUITY,GSK PLC,GLOBAL,,99,1.58,8340426,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,ICLR US EQUITY,ICON PLC,GLOBAL,,46,1.4,7381295,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,226950,올릭스,KR,,38,1.18,6209200,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,318060,그래피,KR,,107,0.9,4729400,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,174900,앱클론,KR,,88,0.88,4628800,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,485810,140410,메지온,KR,,31,0.68,3586700,https://timeetf.co.kr/pdf_excel.php?idx=9&pdfDate=2026-03-05,2026-05-22T15:50:44.013Z
+2026-03-05,494180,AAPL US EQUITY,Apple Inc,GLOBAL,,131,7.5,51004555,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,NVDA US EQUITY,NVIDIA Corp,GLOBAL,,180,7.03,47842165,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,WMT US EQUITY,Walmart Inc,GLOBAL,,250,6.94,47205185,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,CASH,현금,CASH,,0,5.36,36494717,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,440110,파두,KR,,626,5.02,34117000,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,ONON US EQUITY,On Holding AG,GLOBAL,,500,4.76,32409971,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,NKE US EQUITY,NIKE Inc,GLOBAL,,332,4.28,29106943,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,TGT US EQUITY,Target Corp,GLOBAL,,158,4.14,28175343,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,GOOGL US EQUITY,Alphabet Inc,GLOBAL,,62,4.08,27784977,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,AS US EQUITY,Amer Sports Inc,GLOBAL,,500,4.01,27250652,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,TPR US EQUITY,Tapestry Inc,GLOBAL,,100,3.35,22795480,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,CRCL US EQUITY,Circle Internet Group Inc,GLOBAL,,150,3.24,22061070,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,PA1436583006,Carnival Corp,GLOBAL,,500,3.1,21057993,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,BABA US EQUITY,Alibaba Group Holding Ltd,GLOBAL,,105,3.09,21016585,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,SN US EQUITY,SharkNinja Inc,GLOBAL,,109,2.74,18623237,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,NTES US EQUITY,NetEase Inc,GLOBAL,,108,2.71,18423684,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,NFLX US EQUITY,Netflix Inc,GLOBAL,,123,2.61,17739643,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,COST US EQUITY,Costco Wholesale Corp,GLOBAL,,11,2.41,16364370,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,DECK US EQUITY,Deckers Outdoor Corp,GLOBAL,,100,2.38,16217533,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,005930,삼성전자,KR,,90,2.28,15498000,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,042520,한스바이오메드,KR,,329,2.07,14064750,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,M US EQUITY,Macys Inc,GLOBAL,,507,2.01,13681362,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,700 HK EQUITY,Tencent Holdings Ltd,GLOBAL,,141,2,13599275,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,TSLA US EQUITY,Tesla Inc,GLOBAL,,22,1.87,12744713,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,290650,엘앤씨바이오,KR,,160,1.78,12128000,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,ULTA US EQUITY,Ulta Beauty Inc,GLOBAL,,11,1.6,10862543,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,LYV US EQUITY,Live Nation Entertainment Inc,GLOBAL,,45,1.58,10766148,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,LVS US EQUITY,Las Vegas Sands Corp,GLOBAL,,119,1.44,9784696,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,DAL US EQUITY,Delta Air Lines Inc,GLOBAL,,100,1.4,9536252,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,RL US EQUITY,Ralph Lauren Corp,GLOBAL,,17,1.33,9056427,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,278470,에이피알,KR,,25,0.98,6675000,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,494180,003230,삼양식품,KR,,6,0.92,6240000,https://timeetf.co.kr/pdf_excel.php?idx=8&pdfDate=2026-03-05,2026-05-22T15:50:44.014Z
+2026-03-05,495060,000660,SK하이닉스,KR,,289,23.48,245361000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,005930,삼성전자,KR,,1000,16.48,172200000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,005380,현대차,KR,,141,6.76,70641000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,006800,미래에셋증권,KR,,1014,5.48,57291000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,402340,SK스퀘어,KR,,83,4.03,42081000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,012450,한화에어로스페이스,KR,,29,3.67,38367000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,003530,한화투자증권,KR,,5997,3.61,37721130,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,071050,한국금융지주,KR,,176,3.48,36344000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,039490,키움증권,KR,,89,3.17,33152500,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,086790,하나금융지주,KR,,280,2.83,29540000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,042700,한미반도체,KR,,104,2.58,26936000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,316140,우리금융지주,KR,,759,2.31,24136200,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,000150,두산,KR,,23,2.12,22149000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,012330,현대모비스,KR,,50,1.91,19950000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,CASH,현금,CASH,,0,1.88,19634557,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,034730,SK,KR,,47,1.48,15510000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,267260,HD현대일렉트릭,KR,,15,1.25,13065000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,010130,고려아연,KR,,8,1.25,13056000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,267250,HD현대,KR,,47,1.18,12290500,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,017670,SK텔레콤,KR,,165,1.11,11599500,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,128940,한미약품,KR,,24,1.1,11472000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,000270,기아,KR,,69,1.04,10812300,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,000880,한화,KR,,94,1.02,10650200,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,033780,KT&G,KR,,69,1,10460400,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,105560,KB금융,KR,,69,0.91,9501300,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,010120,LS ELECTRIC,KR,,15,0.9,9390000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,298040,효성중공업,KR,,4,0.88,9188000,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,267270,HD건설기계,KR,,75,0.85,8872500,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,055550,신한지주,KR,,99,0.84,8791200,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,009830,한화솔루션,KR,,188,0.72,7510600,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
+2026-03-05,495060,100790,미래에셋벤처투자,KR,,418,0.71,7398600,https://timeetf.co.kr/pdf_excel.php?idx=15&pdfDate=2026-03-05,2026-05-22T15:50:44.015Z
