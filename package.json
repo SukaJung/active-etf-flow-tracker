@@ -5,8 +5,10 @@
   "type": "module",
   "scripts": {
     "collect": "node scripts/collect.mjs",
+    "collect:koact-slow": "node scripts/collect-koact-slow-history.mjs",
     "collect:timefolio-history": "node scripts/collect-timefolio-history.mjs",
     "discover:timefolio": "node scripts/discover-timefolio.mjs",
+    "import:koact-slow": "node scripts/import-koact-slow-raw.mjs",
     "start": "node server.mjs",
     "test": "node --test"
   }

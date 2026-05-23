@@ -26,8 +26,7 @@ export async function collectKoactHoldingsByDate(source, date, options = {}) {
   const fId = options.fId || getKoactId(source);
   if (!fId) throw new Error(`Missing KoAct fId for ${source.code} ${source.name}`);
 
-  const apiDate = date.replaceAll("-", "");
-  const url = `${KOACT_BASE_URL}/api/v1/product/etf-pdf/${fId}.do?gijunYMD=${apiDate}`;
+  const url = koactPdfUrl(source, date, { fId });
   const json = options.json || (await fetchJson(url));
   const pdf = json.pdf || json;
   const rows = Array.isArray(pdf.list) ? pdf.list : [];
@@ -53,6 +52,12 @@ export async function collectKoactHoldingsByDate(source, date, options = {}) {
       collected_at: new Date().toISOString()
     };
   });
+}
+
+export function koactPdfUrl(source, date, options = {}) {
+  const fId = options.fId || getKoactId(source);
+  if (!fId) throw new Error(`Missing KoAct fId for ${source.code} ${source.name}`);
+  return `${KOACT_BASE_URL}/api/v1/product/etf-pdf/${fId}.do?gijunYMD=${date.replaceAll("-", "")}`;
 }
 
 export function getKoactId(source) {

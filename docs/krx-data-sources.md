@@ -42,3 +42,26 @@ Use KRX as the primary metadata source:
 3. Manager websites: fallback for composition data when KRX PDF is inaccessible or delayed.
 
 This keeps manager-specific collectors like TIMEFOLIO and KoAct as fallbacks instead of making them the foundation.
+
+## KoAct Slow Backfill
+
+KoAct exposes holdings through a JSON endpoint, but repeated fast requests can trigger Cloudflare. Use the slow collector for backfills:
+
+```bash
+npm run collect:koact-slow -- --from 2026-05-01 --to 2026-05-22 --delay-ms 120000 --retry-delay-ms 600000
+```
+
+The script:
+
+- Writes raw JSON to `data/raw/koact_pdf_slow/`.
+- Appends progress to `data/raw/koact_pdf_slow_progress.jsonl`.
+- Skips ETF/date pairs already present in `data/snapshots`.
+- Merges only successful holdings responses into the snapshot CSV.
+- Runs newest dates first by default so recent analysis fills before old backfill.
+
+In this Codex desktop environment, use the PowerShell downloader when Node fetch cannot reach external sites:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\collect-koact-slow-download.ps1 -From 2026-05-01 -To 2026-05-22 -DelaySeconds 120
+npm run import:koact-slow
+```
